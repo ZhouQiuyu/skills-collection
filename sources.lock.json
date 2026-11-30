@@ -89,7 +89,7 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "968fb3156775cd86f2b2be8652fa25971b9ecacd",
+      "revision": "8dcc92c1970fa40d204dcdcce42bda9862371501",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
