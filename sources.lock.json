@@ -89,7 +89,7 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "revision": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
@@ -272,7 +272,7 @@
           "executable": false
         },
         "scripts/design_system.py": {
-          "sha256": "58bbfd0ab16ed5737195752bb15f458b661b39e7a6352421e6409ac1eb8e0fc7",
+          "sha256": "d5b9c3fc88c0495ea1e986a229bb7dd8a607f4cb07da80f115adbc1bb63ace65",
           "executable": false
         },
         "scripts/preview.py": {
@@ -336,7 +336,7 @@
           "executable": false
         },
         "scripts/tests/fixtures/relevance-thresholds.json": {
-          "sha256": "7cfcbd7ada0e03e93a1878ee1637f37d4057455b38c55c4c709bcd0675ab3331",
+          "sha256": "c304df5c3a37f4e7995e944f61ce0c97fb9cb8af0b43eb1ef2514c77129b702e",
           "executable": false
         },
         "scripts/tests/test_ambient_motion.py": {
@@ -364,7 +364,7 @@
           "executable": false
         },
         "scripts/tests/test_design_system_mode.py": {
-          "sha256": "acc4c55dfe5279ee4963b3a19ceb3928a93ff9ed194aed5de7e9da051d862d66",
+          "sha256": "994c0710e448bd6101a48b34cf7d7f98581f2ba7f360d69a8198e297c8e473f0",
           "executable": false
         },
         "scripts/tests/test_design_system_preview.py": {
