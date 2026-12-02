@@ -89,7 +89,7 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
+      "revision": "5b829a25718a9156c809403bc09d259ca87e89b7",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
@@ -272,7 +272,7 @@
           "executable": false
         },
         "scripts/design_system.py": {
-          "sha256": "d5b9c3fc88c0495ea1e986a229bb7dd8a607f4cb07da80f115adbc1bb63ace65",
+          "sha256": "ebe94b8b7c1543c123262907c68ccfe93ae355d530e13db08f89dda5a31b3cd8",
           "executable": false
         },
         "scripts/preview.py": {
@@ -284,7 +284,7 @@
           "executable": false
         },
         "scripts/search.py": {
-          "sha256": "d6ae5b3421ff9fb7fde20c817d83b0b89feb557ebb9201d9effe2b3e3e8d89fc",
+          "sha256": "539c0079790e78daa37a5febd23fe848128e622d747c4aec1e9433f9c4a40080",
           "executable": false
         },
         "scripts/tests/fixtures/catalogs/google-api.json": {
@@ -336,11 +336,15 @@
           "executable": false
         },
         "scripts/tests/fixtures/relevance-thresholds.json": {
-          "sha256": "c304df5c3a37f4e7995e944f61ce0c97fb9cb8af0b43eb1ef2514c77129b702e",
+          "sha256": "708cffa451b0328b00d26603319d2cefc5cd6facd0eced08412022f46777320a",
           "executable": false
         },
         "scripts/tests/test_ambient_motion.py": {
           "sha256": "493f4070706c00549ccae15e19a880e228ec355df89e273a13bc3f55245aeb82",
+          "executable": false
+        },
+        "scripts/tests/test_ansi_display_width.py": {
+          "sha256": "e65446ff0785d04df732d2baa57efcceabeec57123e1b7d9070e69613f7f7f4e",
           "executable": false
         },
         "scripts/tests/test_catalog_refresh.py": {
@@ -379,6 +383,10 @@
           "sha256": "a23e0207074079390caf5c4720b8f4c96d8d8c4dac18a448826553fb6561b4f7",
           "executable": false
         },
+        "scripts/tests/test_detect_page_type.py": {
+          "sha256": "535c987e6b0b8b4a064a39fa46e9db1d14f152833991759c9873ba40699f5ef0",
+          "executable": false
+        },
         "scripts/tests/test_form_error_handling.py": {
           "sha256": "39ebda1e6d4f01e6d5a80f9143600af2cf78112cbb87c61e62aeb9cd28a29526",
           "executable": false
@@ -405,6 +413,10 @@
         },
         "scripts/tests/test_rtl_support.py": {
           "sha256": "b41abae964f8e5919af4b21b9d629ed772d9a5bee184f0c0fc8cec0284859adf",
+          "executable": false
+        },
+        "scripts/tests/test_search_cli_options.py": {
+          "sha256": "9982e064e9b69026cdde473221fb892bf47be3eb8cc6195858e56ff96e798411",
           "executable": false
         },
         "scripts/tests/test_skill_script_paths.py": {
