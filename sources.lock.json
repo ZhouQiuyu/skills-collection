@@ -5,14 +5,14 @@
       "repository": "docwriter-org/plain-writing-skill",
       "ref": "main",
       "path": "skills/plain-writing",
-      "revision": "f0d3630983ac7a82aa580f1c1509d72df739ee12",
+      "revision": "7bd9f882262a242433fd8fb8a32bc9189fe1dc0a",
       "files": {
         "LICENSE": {
           "sha256": "39faf3ed00fe4fe65ffb58cf1d5e8444e193d52f3c0c08437cbfca65e974b1fd",
           "executable": false
         },
         "SKILL.md": {
-          "sha256": "a8872867695a9715b64c0e7a2d51d72ae130c99cc25627c94e0e06558b42268b",
+          "sha256": "21645046b5bf3a955429ae32e921e53f97b2a3ffbbe99c6d5ef61d3c9c385230",
           "executable": false
         }
       }
@@ -89,14 +89,14 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "revision": "81926e821c58e2fd2072db285ff21ae68c19d01f",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
           "executable": false
         },
         "SKILL.md": {
-          "sha256": "39a82568d06b2555ad248afa7dfd035ed991c5d8bd23ae53460bf955da3af967",
+          "sha256": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c",
           "executable": false
         },
         "data/app-interface.csv": {
@@ -272,11 +272,11 @@
           "executable": false
         },
         "scripts/design_system.py": {
-          "sha256": "ebe94b8b7c1543c123262907c68ccfe93ae355d530e13db08f89dda5a31b3cd8",
+          "sha256": "0dc65fada4e5cc3fd17559f4eac3fd157348eb8c01aed4105fd60179a7b50e7a",
           "executable": false
         },
         "scripts/preview.py": {
-          "sha256": "ca34658b15afea5eeabeb19d09a6d7a11f3067ef43a6cc27deaa6f48f1b271fc",
+          "sha256": "de2efee7aaf0662fbff090d35c7071f0b11287e8eaeb385b5aa5805e97a2c3f0",
           "executable": false
         },
         "scripts/reasoning_contract.py": {
@@ -284,7 +284,7 @@
           "executable": false
         },
         "scripts/search.py": {
-          "sha256": "539c0079790e78daa37a5febd23fe848128e622d747c4aec1e9433f9c4a40080",
+          "sha256": "7c6b903c353ce300f4ccec095c921de3bfb14c156e1cac297f51b3eca9928058",
           "executable": false
         },
         "scripts/tests/fixtures/catalogs/google-api.json": {
@@ -336,7 +336,7 @@
           "executable": false
         },
         "scripts/tests/fixtures/relevance-thresholds.json": {
-          "sha256": "4dd79304b4d3a279060237f9e633435ef22fbb658e1f60fe274cf210103cf5a6",
+          "sha256": "7e013c6c28d34b41616c3b44abd988d58f06010c60d8bdcd157a9742770c691b",
           "executable": false
         },
         "scripts/tests/test_ambient_motion.py": {
@@ -371,8 +371,12 @@
           "sha256": "6c819a2596520e47f4f459ed6b763fec5fb71e35a8074563f8c35432fc5c9ced",
           "executable": false
         },
+        "scripts/tests/test_design_system_density.py": {
+          "sha256": "8e3c5d0961af6efcca7c74f9398afd218874f3ac4bdd553d432d295688407a47",
+          "executable": false
+        },
         "scripts/tests/test_design_system_mode.py": {
-          "sha256": "994c0710e448bd6101a48b34cf7d7f98581f2ba7f360d69a8198e297c8e473f0",
+          "sha256": "fade4d334103c78467b5f080bd1f0e565b611ab972aeae46f886eff5c5cdac47",
           "executable": false
         },
         "scripts/tests/test_design_system_preview.py": {
@@ -416,11 +420,11 @@
           "executable": false
         },
         "scripts/tests/test_rtl_support.py": {
-          "sha256": "b41abae964f8e5919af4b21b9d629ed772d9a5bee184f0c0fc8cec0284859adf",
+          "sha256": "a539b06e1b1eb66238e42dda1fb2f6d5d859cc022cff234cadb6f53b440c3076",
           "executable": false
         },
         "scripts/tests/test_search_cli_options.py": {
-          "sha256": "9982e064e9b69026cdde473221fb892bf47be3eb8cc6195858e56ff96e798411",
+          "sha256": "79717c726edf948ae46c8cc7077e9c67cda0e669ccf84e774afe00e5a93b59e1",
           "executable": false
         },
         "scripts/tests/test_skill_script_paths.py": {
