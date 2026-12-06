@@ -89,7 +89,7 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "81926e821c58e2fd2072db285ff21ae68c19d01f",
+      "revision": "9b553f6f9ae69c4fa6d9cbeccc97f96d4c229d87",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
@@ -268,15 +268,15 @@
           "executable": false
         },
         "scripts/core.py": {
-          "sha256": "a80a6f41f52bfe2b6e5c99a49e174f1af666e37788c45360d9885c279b71ff6d",
+          "sha256": "4da8d3c084fc03326ed9eb5e29b5e83e7ef01666527b320596f5c857f7c479df",
           "executable": false
         },
         "scripts/design_system.py": {
-          "sha256": "0dc65fada4e5cc3fd17559f4eac3fd157348eb8c01aed4105fd60179a7b50e7a",
+          "sha256": "7142bbc9392489ec6ab3b50ba88f20daef6c46ad83f475688f5fad7f397489ac",
           "executable": false
         },
         "scripts/preview.py": {
-          "sha256": "de2efee7aaf0662fbff090d35c7071f0b11287e8eaeb385b5aa5805e97a2c3f0",
+          "sha256": "da5cd285784563fc081bdf4d225c8e2e774cf1b2cfa98591d967b62656916256",
           "executable": false
         },
         "scripts/reasoning_contract.py": {
@@ -284,7 +284,7 @@
           "executable": false
         },
         "scripts/search.py": {
-          "sha256": "7c6b903c353ce300f4ccec095c921de3bfb14c156e1cac297f51b3eca9928058",
+          "sha256": "c1ba6faba36f705f0c52893e0456a394e38128bc9c09aa5089fa747a3384e09a",
           "executable": false
         },
         "scripts/tests/fixtures/catalogs/google-api.json": {
@@ -336,7 +336,7 @@
           "executable": false
         },
         "scripts/tests/fixtures/relevance-thresholds.json": {
-          "sha256": "7e013c6c28d34b41616c3b44abd988d58f06010c60d8bdcd157a9742770c691b",
+          "sha256": "28dd0b7ebf1fdaf5911f2515e5809a790f888210218257c95379fd2544bac7a5",
           "executable": false
         },
         "scripts/tests/test_ambient_motion.py": {
@@ -353,6 +353,10 @@
         },
         "scripts/tests/test_catalog_summary_line_endings.py": {
           "sha256": "fa6ff09f0ec2c99013588c77397f5082dddebe8f467e94c5f8378ec9595f4989",
+          "executable": false
+        },
+        "scripts/tests/test_chinese_script_locale.py": {
+          "sha256": "bdf233100d262232d160ee6a43e810814d384a403c0715caf61b81add2c10976",
           "executable": false
         },
         "scripts/tests/test_cjk_search_aliases.py": {
@@ -380,7 +384,7 @@
           "executable": false
         },
         "scripts/tests/test_design_system_preview.py": {
-          "sha256": "e425adfcdc64abfb3be598dadd39624cf8a700db58b97c0f51ea116abecb5caa",
+          "sha256": "46b934abfc3eef00a0981276005033efa11b40cad9a7d0c897ca6f1ca7b242e5",
           "executable": false
         },
         "scripts/tests/test_design_system_stack.py": {
