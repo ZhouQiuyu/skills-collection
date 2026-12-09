@@ -89,14 +89,14 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "e052565b23a83402a4653a86af27c4f9632dd8b1",
+      "revision": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
           "executable": false
         },
         "SKILL.md": {
-          "sha256": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c",
+          "sha256": "e395a1377174ffd6e2aa00a63e7e16df6afe6fcb32c2210bbac2b60117e4e0fd",
           "executable": false
         },
         "data/app-interface.csv": {
@@ -260,11 +260,11 @@
           "executable": false
         },
         "references/pro-rules.md": {
-          "sha256": "d28442d61c310b49c054a4ea736f89fb3008beebdbbc38c4b3a540b8f7fadf23",
+          "sha256": "a70245dd2ddd295d363cb162269aa692fae82ace82f435caf91ef79f5433565f",
           "executable": false
         },
         "references/quick-reference.md": {
-          "sha256": "ede37ffbdd543eb56c4ca328155d395fef979b3bf3e9c25581123c5cb46fdb65",
+          "sha256": "96abf9945ed3f0b14a304d45a4d0a1453cce37f8130977caad0940415167eb3c",
           "executable": false
         },
         "scripts/core.py": {
@@ -272,7 +272,7 @@
           "executable": false
         },
         "scripts/design_system.py": {
-          "sha256": "6527857aa77b7004f05c4862dbb7ec306a65c989f9fbc8e954e5275bfb474550",
+          "sha256": "80630f9b17bda3f113ee247380052b99455ae478507b5df782cb26dd7382bbab",
           "executable": false
         },
         "scripts/preview.py": {
@@ -336,7 +336,7 @@
           "executable": false
         },
         "scripts/tests/fixtures/relevance-thresholds.json": {
-          "sha256": "b18e9fa6fe5531756cf33ec2eafcbca73a9510d7e754eba394206c7b97d05150",
+          "sha256": "bfbd6a34eccc40df47e4d4cf57b4b270f1cf16b75b4a812026dda4dde8f5dd86",
           "executable": false
         },
         "scripts/tests/test_ambient_motion.py": {
@@ -380,7 +380,7 @@
           "executable": false
         },
         "scripts/tests/test_design_system_mode.py": {
-          "sha256": "fdfd9de0d611543b159c644b3e6a2c13404a938ce557b4d67c5a45f822db7537",
+          "sha256": "63b28529bce7a07721ff58c02d26bdc90fd8154c87e8dc4b069bda6e18029921",
           "executable": false
         },
         "scripts/tests/test_design_system_preview.py": {
