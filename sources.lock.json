@@ -89,7 +89,7 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ref": "main",
       "path": ".claude/skills/ui-ux-pro-max",
-      "revision": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
+      "revision": "95b29e8302d486bb41278b3e0d3602637d7e059a",
       "files": {
         "LICENSE": {
           "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
@@ -176,7 +176,7 @@
           "executable": false
         },
         "data/stacks/jetpack-compose.csv": {
-          "sha256": "699de218b286948eaec7d15767b6e1350ee299167e49bf476d82e3ff58724e0a",
+          "sha256": "557d6c6e7be9f68184c546655c65c46831d7558325b7f5652f13b3d1985e7b3f",
           "executable": false
         },
         "data/stacks/laravel.csv": {
@@ -284,7 +284,7 @@
           "executable": false
         },
         "scripts/search.py": {
-          "sha256": "c1ba6faba36f705f0c52893e0456a394e38128bc9c09aa5089fa747a3384e09a",
+          "sha256": "29dba5894aa4252f79a04d6b14bf40ff374870ca421d77679d87f6fbfd9742f3",
           "executable": false
         },
         "scripts/tests/fixtures/catalogs/google-api.json": {
@@ -336,7 +336,7 @@
           "executable": false
         },
         "scripts/tests/fixtures/relevance-thresholds.json": {
-          "sha256": "bfbd6a34eccc40df47e4d4cf57b4b270f1cf16b75b4a812026dda4dde8f5dd86",
+          "sha256": "1f879fe971fcdaf8fca39346be7c8d4ea90843e130a4db460fbb2965902eb136",
           "executable": false
         },
         "scripts/tests/test_ambient_motion.py": {
@@ -428,7 +428,7 @@
           "executable": false
         },
         "scripts/tests/test_search_cli_options.py": {
-          "sha256": "79717c726edf948ae46c8cc7077e9c67cda0e669ccf84e774afe00e5a93b59e1",
+          "sha256": "f02d65ca968b82b43555e0b8bae80a3b70c4983ffd201513303be5fa4b98e82c",
           "executable": false
         },
         "scripts/tests/test_skill_script_paths.py": {
